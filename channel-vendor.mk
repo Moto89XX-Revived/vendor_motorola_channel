@@ -14,6 +14,9 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/channel/proprietary/vendor/etc/acdbdata/common/Headset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/common/Headset_cal.acdb \
     vendor/motorola/channel/proprietary/vendor/etc/acdbdata/common/Speaker_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/common/Speaker_cal.acdb \
     vendor/motorola/channel/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-channel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint@2.1-service-channel.rc \
+    vendor/motorola/channel/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc \
+    vendor/motorola/channel/proprietary/vendor/etc/init/android.hardware.keymaster@4.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.0-service-qti.rc \
+    vendor/motorola/channel/proprietary/vendor/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc \
     vendor/motorola/channel/proprietary/vendor/etc/qdcm_calib_data_mipi_mot_vid_djn_hd_568.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_mipi_mot_vid_djn_hd_568.xml \
     vendor/motorola/channel/proprietary/vendor/etc/qdcm_calib_data_mipi_mot_vid_djn_hd_569.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_mipi_mot_vid_djn_hd_569.xml \
     vendor/motorola/channel/proprietary/vendor/etc/qdcm_calib_data_mipi_mot_vid_dsbj_hd_570.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_mipi_mot_vid_dsbj_hd_570.xml \
@@ -32,10 +35,16 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/channel/proprietary/vendor/firmware/cpp_firmware_v1_8_0.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/cpp_firmware_v1_8_0.fw \
     vendor/motorola/channel/proprietary/vendor/firmware/ilitek-dsbj-ILI9881-0B-6C-channel.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ilitek-dsbj-ILI9881-0B-6C-channel.bin \
     vendor/motorola/channel/proprietary/vendor/firmware/novatek_ts-djn-NT36525-181116-08-channel.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts-djn-NT36525-181116-08-channel.bin \
-    vendor/motorola/channel/proprietary/vendor/firmware/novatek_ts-djn-NT36525B-190103-146-channel.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts-djn-NT36525B-190103-146-channel.bin
+    vendor/motorola/channel/proprietary/vendor/firmware/novatek_ts-djn-NT36525B-190103-146-channel.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts-djn-NT36525B-190103-146-channel.bin \
+    vendor/motorola/channel/proprietary/vendor/lib/libadsprpc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libadsprpc.so \
+    vendor/motorola/channel/proprietary/vendor/lib/libsensor_reg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensor_reg.so \
+    vendor/motorola/channel/proprietary/vendor/lib/libtime_genoff.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtime_genoff.so \
+    vendor/motorola/channel/proprietary/vendor/lib/sensor_calibrate.so:$(TARGET_COPY_OUT_VENDOR)/lib/sensor_calibrate.so \
+    vendor/motorola/channel/proprietary/vendor/lib/sensors.rp.so:$(TARGET_COPY_OUT_VENDOR)/lib/sensors.rp.so \
+    vendor/motorola/channel/proprietary/vendor/lib/sensors.ssc.so:$(TARGET_COPY_OUT_VENDOR)/lib/sensors.ssc.so
 
 PRODUCT_PACKAGES += \
-    sensors.ssc \
+    android.frameworks.displayservice@1.0 \
     com.fingerprints.extension@1.0 \
     audio.primary.msm8953-moto \
     camera.msm8953 \
@@ -76,6 +85,7 @@ PRODUCT_PACKAGES += \
     libchromatix_s5k4h7_channel_video_full \
     libchromatix_s5k4h7_channel_zsl_preview_3a \
     libchromatix_s5k4h7_channel_zsl_video_3a \
+    libcppf \
     libdepthmapwrapper \
     libflash_pmic \
     libgralloc1 \
@@ -187,9 +197,20 @@ PRODUCT_PACKAGES += \
     libtinycompress_vendor \
     libmmieffectswrapper \
     libspeakerbundle \
-    capi_v2_smartAmp_TAS25xx.so \
-    tas2560_TI_0 \
-    tas2560_TI_1 \
-    MotCamera2 \
-    charge_only_mode \
-    android.hardware.biometrics.fingerprint@2.1-fpcservice
+    android.hardware.gatekeeper@1.0-impl-qti \
+    vendor.qti.hardware.qteeconnector@1.0-impl \
+    libkeymasterdeviceutils \
+    libkeymasterprovision \
+    libkeymasterutils \
+    libqtikeymaster4 \
+    vendor.qti.hardware.qteeconnector@1.0 \
+    vendor_lib_rfsa_adsp_capi_v2_smartAmp_TAS25xx_so_1 \
+    vendor_lib_rfsa_adsp_tas2560_TI_0_bin \
+    vendor_lib_rfsa_adsp_tas2560_TI_1_bin \
+    android.hardware.biometrics.fingerprint@2.1-fpcservice \
+    android.hardware.gatekeeper@1.0-service-qti \
+    android.hardware.keymaster@4.0-service-qti \
+    vendor.qti.hardware.qteeconnector@1.0-service \
+    qseecomd \
+    rmt_storage \
+    sensors.qti
